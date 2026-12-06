@@ -1,0 +1,801 @@
+/* ===== Variables — paleta rosa / carrusel ===== */
+:root {
+  --bg:             #f6ecec;
+  --bg-cream:       #fdfaf9;
+  --card-pink:      #f3d5d6;
+  --card-pink-soft: #f9e9e9;
+  --card-pink-deep: #efc9cb;
+  --rose:           #c48b95;
+  --rose-deep:      #b07883;
+  --rose-dark:      #8f5f6b;
+  --mauve:          #c9a0aa;
+  --gold:           #c9a84c;
+  --gold-light:     #e2cc82;
+  --gold-dark:      #a8883a;
+  --text:           #5c4a4a;
+  --text-soft:      #7a6565;
+  --white:          #fffdfc;
+  --line-rose:      #e4b8bc;
+  --shadow-rose:    rgba(176, 120, 131, 0.18);
+  --section-padding-y: 44px;
+}
+
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  font-family: "Playfair Display", Georgia, serif;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse at 20% 0%, rgba(243, 213, 214, 0.55) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 100%, rgba(239, 201, 203, 0.45) 0%, transparent 50%);
+  background-attachment: fixed;
+  color: var(--text);
+  line-height: 1.65;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
+h1 {
+  font-family: "Great Vibes", "Playfair Display", cursive;
+  font-weight: 400;
+  color: var(--rose-deep);
+}
+
+h2 {
+  font-family: "Great Vibes", "Playfair Display", cursive;
+  font-weight: 400;
+  font-size: 2.4rem;
+  color: var(--rose-deep);
+}
+
+h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+  font-size: 1.5rem;
+  color: var(--rose);
+}
+
+p {
+  color: var(--text);
+}
+
+/* ===== Botones ===== */
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: linear-gradient(145deg, var(--rose), var(--rose-deep));
+  color: var(--white);
+  text-decoration: none;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-family: "Playfair Display", Georgia, serif;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  box-shadow: 0 6px 16px var(--shadow-rose);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 8px 20px var(--shadow-rose);
+}
+
+.btn-location,
+.btn-map {
+  background: transparent;
+  color: var(--rose-deep);
+  border: 1.5px solid var(--rose);
+  box-shadow: none;
+  font-size: 0.85rem;
+  padding: 8px 24px;
+}
+
+.btn-location:hover,
+.btn-map:hover {
+  background: var(--rose);
+  color: var(--white);
+  box-shadow: none;
+}
+
+/* ===== Sello dorado decorativo ===== */
+.seal-deco {
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 32% 28%, var(--gold-light) 0%, var(--gold) 42%, var(--gold-dark) 100%);
+  box-shadow:
+    inset 0 2px 4px rgba(255, 255, 255, 0.45),
+    inset 0 -3px 6px rgba(0, 0, 0, 0.15),
+    0 4px 10px rgba(168, 136, 58, 0.35);
+  position: relative;
+}
+
+.seal-deco::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+}
+
+.seal-deco--sm {
+  width: 42px;
+  height: 42px;
+  margin-bottom: 12px;
+}
+
+.seal-deco--sm::after {
+  inset: 6px;
+}
+
+/* ===== Ornamento divider ===== */
+.ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 8px auto 4px;
+  color: var(--rose);
+  font-size: 1.1rem;
+}
+
+.ornament::before,
+.ornament::after {
+  content: "";
+  width: 48px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--line-rose), transparent);
+}
+
+/* ===== Hero ===== */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, rgba(253, 250, 249, 0.72) 0%, rgba(246, 236, 236, 0.88) 100%),
+    url("imagenesMartha/img1.jpeg?v=20261206") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 640px;
+  animation: fadeContent 1.5s ease;
+  background: rgba(255, 253, 252, 0.88);
+  border: 1px solid rgba(228, 184, 188, 0.65);
+  border-radius: 8px;
+  padding: 56px 32px 48px;
+  box-shadow: 0 16px 40px var(--shadow-rose);
+  backdrop-filter: blur(6px);
+}
+
+.hero-corona {
+  display: none;
+}
+
+.hero .seal-deco {
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--rose);
+  margin-bottom: 8px;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 10vw, 4.5rem);
+  line-height: 1.15;
+  margin-bottom: 12px;
+  color: var(--rose-deep);
+}
+
+.date {
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--text-soft);
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.hero-flecha {
+  width: 28px;
+  height: 28px;
+  margin-top: 28px;
+  border-right: 2.5px solid var(--rose);
+  border-bottom: 2.5px solid var(--rose);
+  transform: rotate(45deg);
+  animation: flechaBaja 1.8s ease-in-out infinite;
+  opacity: 0.85;
+}
+
+/* flecha ahora es un chevron CSS: el img se oculta */
+img.hero-flecha {
+  display: none;
+}
+
+.scroll-chevron {
+  display: block;
+  width: 22px;
+  height: 22px;
+  margin: 32px auto 0;
+  border-right: 2.5px solid var(--rose);
+  border-bottom: 2.5px solid var(--rose);
+  transform: rotate(45deg);
+  animation: flechaBaja 1.8s ease-in-out infinite;
+}
+
+@keyframes flechaBaja {
+  0% {
+    transform: rotate(45deg) translate(0, 0);
+    opacity: 1;
+  }
+  70% {
+    transform: rotate(45deg) translate(8px, 8px);
+    opacity: 1;
+  }
+  100% {
+    transform: rotate(45deg) translate(4px, 4px);
+    opacity: 0;
+  }
+}
+
+.info-highlight {
+  font-family: "Great Vibes", cursive;
+  font-size: 2.6rem;
+  font-weight: 400;
+  color: var(--rose-deep);
+  margin: 18px 0;
+}
+
+/* ===== Secciones ===== */
+.section {
+  position: relative;
+  z-index: 2;
+  width: calc(100% - 48px);
+  max-width: 640px;
+  margin: 28px auto;
+  padding: var(--section-padding-y) 28px;
+  text-align: center;
+  background: linear-gradient(180deg, var(--white) 0%, var(--card-pink-soft) 100%);
+  border: 1px solid rgba(228, 184, 188, 0.7);
+  border-radius: 6px;
+  box-shadow: 0 10px 28px var(--shadow-rose);
+}
+
+.section::before {
+  content: "";
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  border: 1px solid rgba(228, 184, 188, 0.45);
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+#invitation-content > section.section:nth-of-type(odd):not(.section--final)::before {
+  border-color: rgba(228, 184, 188, 0.45);
+}
+
+.section--final::before {
+  display: none;
+}
+
+.section h2 {
+  font-size: 2.4rem;
+  margin-bottom: 18px;
+  color: var(--rose-deep);
+}
+
+.section p {
+  font-size: 1.08rem;
+  margin-bottom: 14px;
+}
+
+.section p strong {
+  color: var(--rose-dark);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.names {
+  font-size: 1.15rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text);
+  margin: 6px 0;
+}
+
+.section-image {
+  display: block;
+  width: 100px;
+  max-width: 70%;
+  height: auto;
+  margin: 20px auto 25px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.section-image:hover {
+  transform: scale(1.05);
+}
+
+.section-image--framed {
+  width: min(100%, 480px);
+  max-width: 100%;
+  margin: 8px auto;
+  border-radius: 6px;
+  border: 6px solid var(--white);
+  box-shadow: 0 8px 24px var(--shadow-rose);
+}
+
+.section-image--dress-code,
+.section-image--final-castle {
+  display: none;
+}
+
+.section-subtitle {
+  font-family: "Great Vibes", cursive;
+  font-style: normal;
+  font-size: 2rem;
+  font-weight: 400;
+  color: var(--rose-deep);
+  margin: 8px 0 16px;
+}
+
+/* ===== Dress code swatches ===== */
+.dress-swatches {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin: 22px 0 8px;
+}
+
+.dress-swatches span {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 3px 8px rgba(92, 74, 74, 0.18);
+}
+
+.dress-swatches span:nth-child(1) { background: #8b6f63; }
+.dress-swatches span:nth-child(2) { background: #b5a695; }
+.dress-swatches span:nth-child(3) { background: #d4c4a8; }
+.dress-swatches span:nth-child(4) { background: #f0e6d8; }
+
+/* ===== Contador ===== */
+.countdown-title {
+  font-family: "Great Vibes", cursive;
+  font-size: 2.4rem;
+  color: var(--rose-deep);
+  margin-bottom: 8px;
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.countdown > div {
+  background: var(--white);
+  padding: 16px 8px;
+  border: 1px solid var(--line-rose);
+  border-radius: 999px;
+  box-shadow: 0 4px 12px var(--shadow-rose);
+}
+
+.countdown span {
+  font-size: 1.9rem;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--rose-deep);
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown p {
+  margin: 6px 0 0;
+  font-size: 0.75rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--rose);
+}
+
+/* ===== Fecha destacada (estilo ovalo) ===== */
+.date-badge {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 160px;
+  padding: 28px 36px;
+  margin: 12px auto 8px;
+  background: linear-gradient(180deg, #fffefb, #f7efee);
+  border: 2px solid var(--line-rose);
+  border-radius: 50% / 42%;
+  box-shadow: 0 8px 20px var(--shadow-rose);
+}
+
+.date-badge .weekday {
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--rose);
+}
+
+.date-badge .month {
+  font-family: "Great Vibes", cursive;
+  font-size: 2rem;
+  color: var(--rose-deep);
+  line-height: 1.2;
+}
+
+.date-badge .day {
+  font-size: 2.6rem;
+  font-weight: 600;
+  color: var(--rose-deep);
+  line-height: 1;
+}
+
+.date-badge .year {
+  font-size: 1.1rem;
+  letter-spacing: 3px;
+  color: var(--text-soft);
+}
+
+/* ===== Ceremonia / Recepción (2 columnas) ===== */
+.event-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.event-card {
+  background: var(--card-pink-soft);
+  border: 1px solid var(--line-rose);
+  border-radius: 6px;
+  padding: 22px 14px;
+}
+
+.event-card h3 {
+  font-family: "Great Vibes", cursive;
+  font-style: normal;
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: var(--rose-deep);
+  margin-bottom: 6px;
+}
+
+.event-card .time {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--rose-dark);
+  margin-bottom: 4px;
+}
+
+.event-card .place {
+  font-size: 0.95rem;
+  color: var(--text-soft);
+  margin-bottom: 14px;
+}
+
+/* ===== Envelope screen (original plantilla Nefris) ===== */
+.envelope-screen {
+  position: fixed;
+  inset: 0;
+  background: #2f2f2f;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.envelope {
+  position: relative;
+  width: 375px;
+  height: 667px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.45);
+  transition: transform 1.5s ease;
+}
+
+.sobre-derecho {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  transition: transform 1.6s ease, opacity 1.6s ease;
+}
+
+.sobre-izquierdo {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 375px;
+  height: 667px;
+  object-fit: contain;
+  object-position: left center;
+  z-index: 2;
+  transition: transform 1.5s ease, opacity 1.5s ease;
+}
+
+.seal-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-35%, -50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 3;
+  animation: pulseSeal 1.6s infinite ease-in-out;
+}
+
+.seal-button img {
+  width: 120px;
+  height: auto;
+}
+
+.seal-button::before,
+.seal-button::after {
+  display: none;
+}
+
+/* ===== Envelope open state ===== */
+.envelope-screen.open .envelope {
+  transform: scale(1.04);
+}
+
+.envelope-screen.open .seal-button {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  animation: none;
+}
+
+.envelope-screen.open .sobre-izquierdo {
+  transform: translateX(-120%) rotate(-8deg) scale(1.03);
+  opacity: 0;
+}
+
+.envelope-screen.open .sobre-derecho {
+  transform: translateX(120%) rotate(6deg) scale(1.03);
+  opacity: 0;
+}
+
+/* ===== Envelope hide state ===== */
+.envelope-screen.hide {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 1s ease;
+}
+
+/* ===== Invitation content ===== */
+.hidden {
+  display: none;
+}
+
+.show-content {
+  display: block;
+  animation: fadeContent 1s ease;
+}
+
+/* ===== Animations ===== */
+@keyframes pulseSeal {
+  0% {
+    transform: translate(-35%, -50%) scale(1);
+  }
+  50% {
+    transform: translate(-35%, -50%) scale(1.08);
+  }
+  100% {
+    transform: translate(-35%, -50%) scale(1);
+  }
+}
+
+@keyframes fadeContent {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== RSVP Modal ===== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(143, 95, 107, 0.45);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  animation: fadeContent 0.25s ease;
+}
+
+.modal-overlay.hidden {
+  display: none;
+}
+
+.modal-box {
+  background: linear-gradient(180deg, var(--white), var(--card-pink-soft));
+  border: 1px solid var(--line-rose);
+  border-radius: 16px;
+  padding: 36px 32px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 20px 60px rgba(92, 74, 74, 0.25);
+}
+
+.modal-box h3 {
+  font-family: "Great Vibes", cursive;
+  font-style: normal;
+  font-size: 2rem;
+  font-weight: 400;
+  color: var(--rose-deep);
+  margin-bottom: 10px;
+}
+
+.modal-box > p {
+  font-size: 1rem;
+  color: var(--text);
+  margin-bottom: 20px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--rose);
+  transition: color 0.2s ease;
+}
+
+.modal-close:hover {
+  color: var(--rose-dark);
+}
+
+.modal-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid var(--line-rose);
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: "Playfair Display", Georgia, serif;
+  color: var(--text);
+  background: var(--white);
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.modal-input:focus {
+  border-color: var(--rose);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--rose-deep);
+  border: 1.5px solid var(--rose);
+  box-shadow: none;
+}
+
+.btn--outline:hover {
+  background: var(--rose);
+  color: var(--white);
+}
+
+.rsvp-error {
+  color: #c45c5c;
+  font-size: 0.85rem;
+  margin-top: 6px;
+  margin-bottom: 0;
+}
+
+.rsvp-success {
+  color: #6a9a6e;
+  font-size: 0.95rem;
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+
+/* ===== Footer ===== */
+.footer {
+  text-align: center;
+  padding: 32px 20px 48px;
+  color: var(--rose);
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .hero-content {
+    padding: 44px 22px 40px;
+  }
+
+  .section {
+    width: calc(100% - 32px);
+    padding: 36px 20px;
+  }
+
+  .countdown {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .countdown span {
+    font-size: 1.7rem;
+  }
+
+  .event-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-box {
+    padding: 28px 20px;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+  }
+}
