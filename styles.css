@@ -425,7 +425,7 @@ p {
 /* ===== Sección Mis Papás (estilo img2.jpeg) ===== */
 .section-papas {
   max-width: 720px;
-  min-height: 540px;
+  min-height: 520px;
   padding: 72px 20px 56px;
   background:
     url("imagenesMartha/fondoPapas.png?v=20261212") center / cover no-repeat;
@@ -434,7 +434,6 @@ p {
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  overflow: visible;
 }
 
 .section-papas::before {
@@ -443,18 +442,15 @@ p {
 
 .papas-card {
   position: relative;
-  width: min(92%, 380px);
-  margin-right: -8%;
-  margin-bottom: -36px;
-  padding: 56px 32px 52px;
+  width: min(100%, 340px);
+  margin-right: 6%;
+  padding: 52px 28px 44px;
   text-align: center;
   background:
     linear-gradient(165deg, #f4d4d7 0%, #efc5ca 48%, #ebbcc2 100%);
   border: 1px solid rgba(255, 255, 255, 0.45);
   border-radius: 4px;
-  box-shadow: 0 14px 36px rgba(143, 95, 107, 0.25);
-  transform: rotate(1.6deg);
-  z-index: 2;
+  box-shadow: 0 12px 32px rgba(143, 95, 107, 0.22);
 }
 
 .papas-seal {
@@ -938,17 +934,15 @@ p {
   }
 
   .section-papas {
-    min-height: 480px;
-    padding: 64px 12px 48px;
+    min-height: 460px;
+    padding: 64px 12px 40px;
     justify-content: center;
   }
 
   .papas-card {
-    margin-right: -4%;
-    margin-bottom: -28px;
-    width: min(94%, 320px);
+    margin-right: 0;
+    width: min(100%, 300px);
     padding: 48px 22px 36px;
-    transform: rotate(1.2deg);
   }
 
   .papas-card h2 {
