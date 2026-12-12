@@ -65,7 +65,7 @@ invitacion-martha-fernanda/
 | `script.js` | `WHATSAPP_NUMBER` | `"NUMERO_WHATSAPP_AQUI"` | Número con código de país |
 | `script.js` | `APPS_SCRIPT_URL` | `"APPS_SCRIPT_URL_AQUI"` | URL del Apps Script (opcional) |
 | `imagenesMartha/` | Fotos | `img1.jpeg` copiado de Nefris (placeholder) | Fotos de Martha |
-| `styles.css` | Foto hero | `imagenesMartha/img1.jpeg` | Foto real de Martha |
+| `styles.css` | Foto hero | `imagenesMartha/Portada.png` | Portada actual del hero |
 | `music/` | Música | "La Valse de LAmour" (de Nefris) | Canción elegida |
 | `img/` | Assets Nefris | sobres/íconos azules ya no se usan en el flujo principal | Eliminar o reemplazar si se desea |
 | `ImgsReferencia/` | Referencias de diseño | img1-3.jpeg (carrusel rosa) | Guía visual del rediseño |
@@ -109,6 +109,13 @@ Tipografía: **Great Vibes** (nombres/títulos script) + **Playfair Display** (c
 ---
 
 ## Changelog
+
+### [12 diciembre 2026]
+**Hero con Portada.png**
+- `index.html`: hero ya no tiene textos (sello, "Mis 1 añitos", nombre, fecha); ahora solo muestra `imagenesMartha/Portada.png` + chevron de scroll
+- `styles.css`: fondo del hero = mismo rosa de la página (sin foto `img1.jpeg`); `.hero-portada` centrada con sombra suave
+- Eliminados estilos huérfanos de `.subtitle`, `.date`, `.hero-flecha` en el hero
+- `styles.css?v=20261212-1`
 
 ### [6 diciembre 2026]
 **Restaurada animación original del sobre**

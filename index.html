@@ -15,8 +15,8 @@
   <link rel="preload" as="image" href="img/sobre-derecho.webp?v=20261206" type="image/webp">
   <link rel="preload" as="image" href="img/sobre-izquierdo.webp?v=20261206" type="image/webp">
   <link rel="preload" as="image" href="img/sello.webp?v=20261206" type="image/webp">
-  <link rel="preload" as="image" href="imagenesMartha/img1.jpeg?v=20261206" type="image/jpeg">
-  <link rel="stylesheet" href="styles.css?v=20261206-3" />
+  <link rel="preload" as="image" href="imagenesMartha/Portada.png?v=20261212" type="image/png">
+  <link rel="stylesheet" href="styles.css?v=20261212-9" />
 </head>
 <body>
 
@@ -37,11 +37,41 @@
 <main id="invitation-content" class="hidden">
   <section class="hero">
     <div class="hero-content">
-      <span class="seal-deco" aria-hidden="true"></span>
+      <img
+        class="hero-portada"
+        src="imagenesMartha/Portada.png?v=20261212"
+        alt="Martha Fernanda — Mis 1 añitos"
+      >
 
-      <p class="subtitle">Mis 1 añitos</p>
-      <h1>Martha Fernanda</h1>
-      <p class="date">Fecha por confirmar</p>
+      <!-- Reproductor decorativo -->
+      <div class="player-deco" aria-hidden="true">
+        <p class="player-text">Acompáñenos a celebrar</p>
+        <div class="player-row">
+          <span class="player-note">♪</span>
+
+          <span class="player-wave">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </span>
+
+          <span class="player-controls">
+            <button class="player-btn player-prev" tabindex="-1">
+              <span></span><span></span>
+            </button>
+            <button class="player-btn player-play" tabindex="-1">
+              <span class="player-play-icon"></span>
+            </button>
+            <button class="player-btn player-next" tabindex="-1">
+              <span></span><span></span>
+            </button>
+          </span>
+
+          <span class="player-wave">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </span>
+
+          <span class="player-note">♫</span>
+        </div>
+      </div>
 
       <span class="scroll-chevron" aria-hidden="true"></span>
     </div>
