@@ -17,7 +17,9 @@
   <link rel="preload" as="image" href="img/sello.webp?v=20261206" type="image/webp">
   <link rel="preload" as="image" href="imagenesMartha/Portada.png?v=20261212" type="image/png">
   <link rel="preload" as="image" href="imagenesMartha/fondoPapas.png?v=20261212" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=20261212-12" />
+  <link rel="preload" as="image" href="imagenesMartha/Horario.png?v=20261212" type="image/png">
+  <link rel="preload" as="image" href="Carrusel/Carrusel1.jpg?v=20261212" type="image/jpeg">
+  <link rel="stylesheet" href="styles.css?v=20261212-19" />
 </head>
 <body>
 
@@ -107,63 +109,49 @@
     </div>
   </section>
 
-  <section class="section fade-in">
-    <span class="seal-deco seal-deco--sm" aria-hidden="true"></span>
-    <p class="countdown-title">Faltan</p>
+  <section class="section section-detalles fade-in">
+    <div class="detalles-left">
+      <span class="seal-deco seal-deco--sm" aria-hidden="true"></span>
 
-    <div class="countdown">
-      <div>
-        <span id="days">00</span>
-        <p>Días</p>
+      <p class="countdown-title">Faltan</p>
+      <div class="countdown">
+        <div>
+          <span id="days">00</span>
+          <p>Días</p>
+        </div>
+        <div>
+          <span id="hours">00</span>
+          <p>Horas</p>
+        </div>
+        <div>
+          <span id="minutes">00</span>
+          <p>Minutos</p>
+        </div>
+        <div>
+          <span id="seconds">00</span>
+          <p>Segundos</p>
+        </div>
       </div>
-      <div>
-        <span id="hours">00</span>
-        <p>Horas</p>
-      </div>
-      <div>
-        <span id="minutes">00</span>
-        <p>Minutos</p>
-      </div>
-      <div>
-        <span id="seconds">00</span>
-        <p>Segundos</p>
-      </div>
+    </div>
+
+    <div class="detalles-right">
+      <img
+        src="imagenesMartha/Horario.png?v=20261212"
+        alt="Fecha del evento"
+        class="horario-img"
+      >
     </div>
   </section>
 
-  <section class="section fade-in">
-    <span class="seal-deco seal-deco--sm" aria-hidden="true"></span>
-    <h2>Detalles del evento</h2>
-
-    <div class="date-badge">
-      <span class="weekday">Día por confirmar</span>
-      <span class="month">Fecha</span>
-      <span class="day">—</span>
-      <span class="year">2026</span>
+  <section class="section section-carousel fade-in">
+    <div class="carousel" id="photo-carousel">
+      <img src="Carrusel/Carrusel1.jpg?v=20261212" alt="Martha Fernanda 1" class="carousel-slide active">
+      <img src="Carrusel/Carrusel2.jpeg?v=20261212" alt="Martha Fernanda 2" class="carousel-slide">
+      <img src="Carrusel/Carrusel3.jpg?v=20261212" alt="Martha Fernanda 3" class="carousel-slide">
+      <img src="Carrusel/Carrusel4.jpeg?v=20261212" alt="Martha Fernanda 4" class="carousel-slide">
+      <img src="Carrusel/Carrusel5.jpg?v=20261212" alt="Martha Fernanda 5" class="carousel-slide">
     </div>
-
-    <div class="event-grid">
-      <div class="event-card">
-        <h3>Ceremonia</h3>
-        <p class="time">Hora por confirmar</p>
-        <p class="place">Lugar por confirmar</p>
-        <a class="btn btn-map" href="#" target="_blank" rel="noopener noreferrer">Ver mapa</a>
-      </div>
-      <div class="event-card">
-        <h3>Recepción</h3>
-        <p class="time">Hora por confirmar</p>
-        <p class="place">Lugar por confirmar</p>
-        <a class="btn btn-map" href="#" target="_blank" rel="noopener noreferrer">Ver mapa</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section fade-in">
-    <img
-      src="imagenesMartha/img1.jpeg?v=20261206"
-      alt="Martha Fernanda"
-      class="section-image section-image--framed"
-    >
+    <div class="carousel-dots" id="carousel-dots" aria-hidden="true"></div>
   </section>
 
   <section class="section fade-in">
@@ -228,6 +216,6 @@
 
 </main>
 
-<script src="script.js?v=20261206"></script>
+<script src="script.js?v=20261212"></script>
 </body>
 </html>

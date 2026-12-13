@@ -111,6 +111,18 @@ Tipografía: **Great Vibes** (nombres/títulos script) + **Playfair Display** (c
 ## Changelog
 
 ### [12 diciembre 2026]
+**Sección Dress Code + Faltan + Horario.png**
+- Fusionadas las secciones "Faltan", "Detalles del evento" y "Dress Code" en una sola `section-detalles`
+- Eliminados Ceremonia, Recepción, date-badge y botones de mapa
+- Layout 2 columnas: izquierda Dress Code + contador; derecha `imagenesMartha/Horario.png` a todo el alto
+- `styles.css?v=20261212-13`
+
+### [12 diciembre 2026]
+**Sección Mis Papás con fondoPapas.png**
+- Fondo `imagenesMartha/fondoPapas.png` + tarjeta rosa a la derecha con sello dorado (estilo img2.jpeg)
+- Nombres: Brisa Alvarado Soria & Cesar Catalan Vargas
+
+### [12 diciembre 2026]
 **Hero con Portada.png**
 - `index.html`: hero ya no tiene textos (sello, "Mis 1 añitos", nombre, fecha); ahora solo muestra `imagenesMartha/Portada.png` + chevron de scroll
 - `styles.css`: fondo del hero = mismo rosa de la página (sin foto `img1.jpeg`); `.hero-portada` centrada con sombra suave

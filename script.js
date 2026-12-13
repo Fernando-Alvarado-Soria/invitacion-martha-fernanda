@@ -85,6 +85,50 @@ const observer = new IntersectionObserver(
 
 document.querySelectorAll(".fade-in").forEach((el) => observer.observe(el));
 
+// ===== Carrusel de fotos =====
+const carousel = document.getElementById("photo-carousel");
+const carouselDots = document.getElementById("carousel-dots");
+
+if (carousel && carouselDots) {
+  const slides = Array.from(carousel.querySelectorAll(".carousel-slide"));
+  const INTERVAL_MS = 3000;
+  let currentIndex = 0;
+  let carouselTimer = null;
+
+  slides.forEach((_, i) => {
+    const dot = document.createElement("button");
+    dot.type = "button";
+    dot.setAttribute("aria-label", `Foto ${i + 1}`);
+    if (i === 0) dot.classList.add("active");
+    dot.addEventListener("click", () => {
+      goToSlide(i);
+      restartCarousel();
+    });
+    carouselDots.appendChild(dot);
+  });
+
+  const dots = Array.from(carouselDots.querySelectorAll("button"));
+
+  function goToSlide(index) {
+    slides[currentIndex].classList.remove("active");
+    dots[currentIndex].classList.remove("active");
+    currentIndex = index;
+    slides[currentIndex].classList.add("active");
+    dots[currentIndex].classList.add("active");
+  }
+
+  function nextSlide() {
+    goToSlide((currentIndex + 1) % slides.length);
+  }
+
+  function restartCarousel() {
+    clearInterval(carouselTimer);
+    carouselTimer = setInterval(nextSlide, INTERVAL_MS);
+  }
+
+  restartCarousel();
+}
+
 // ===== RSVP Modal =====
 
 // Reemplaza este valor con la URL de tu Google Apps Script una vez desplegado
