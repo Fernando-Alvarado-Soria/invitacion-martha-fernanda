@@ -142,7 +142,7 @@ if (carousel && carouselDots) {
 
 // Reemplaza este valor con la URL de tu Google Apps Script una vez desplegado
 const APPS_SCRIPT_URL = "APPS_SCRIPT_URL_AQUI";
-const WHATSAPP_NUMBER = "NUMERO_WHATSAPP_AQUI";
+const WHATSAPP_NUMBER = "527531216260";
 
 const rsvpBtn       = document.getElementById("rsvpBtn");
 const rsvpModal     = document.getElementById("rsvp-modal");
@@ -205,7 +205,7 @@ rsvpConfirm.addEventListener("click", () => {
 
   // Mostrar confirmación y abrir WhatsApp
   const message = encodeURIComponent(
-    `¡Hola! Confirmo mi asistencia a la fiesta de 1 año de Martha Fernanda. Soy ${name}`
+    `¡Hola! Confirmo mi asistencia a la fiesta de Martha Fernanda. Soy ${name}`
   );
 
   rsvpSuccess.textContent = `¡Gracias, ${name}! Abriendo WhatsApp...`;
