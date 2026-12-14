@@ -212,12 +212,5 @@ rsvpConfirm.addEventListener("click", () => {
   rsvpSuccess.classList.remove("hidden");
   rsvpConfirm.textContent = "¡Listo! ✓";
 
-  setTimeout(() => {
-    window.open(
-      `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`,
-      "_blank",
-      "noopener,noreferrer"
-    );
-    closeModal();
-  }, 1500);
+  window.location.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
 });
