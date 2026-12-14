@@ -2,6 +2,7 @@
 const openButton        = document.getElementById("openInvitation");
 const envelopeScreen    = document.getElementById("envelope-screen");
 const invitationContent = document.getElementById("invitation-content");
+const photoIntro        = document.getElementById("photo-intro");
 const scrollBtn         = document.getElementById("scrollBtn");
 
 // ===== Music =====
@@ -9,6 +10,7 @@ const invitationMusic = new Audio("music/La%20Valse%20de%20LAmour.mp3");
 invitationMusic.loop = true;
 invitationMusic.preload = "auto";
 let hasOpenedInvitation = false;
+const PHOTO_INTRO_DURATION = 3600;
 
 // ===== Scroll helpers =====
 function scrollToSection(id) {
@@ -32,12 +34,19 @@ openButton.addEventListener("click", () => {
 
   setTimeout(() => {
     envelopeScreen.classList.add("hide");
-    invitationContent.classList.remove("hidden");
-    invitationContent.classList.add("show-content");
   }, 1500);
 
   setTimeout(() => {
     envelopeScreen.style.display = "none";
+    photoIntro.classList.remove("hidden");
+    photoIntro.classList.add("is-visible");
+
+    setTimeout(() => {
+      photoIntro.classList.remove("is-visible");
+      photoIntro.classList.add("hidden");
+      invitationContent.classList.remove("hidden");
+      invitationContent.classList.add("show-content");
+    }, PHOTO_INTRO_DURATION);
   }, 2500);
 });
 
