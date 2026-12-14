@@ -6,7 +6,7 @@ const photoIntro        = document.getElementById("photo-intro");
 const scrollBtn         = document.getElementById("scrollBtn");
 
 // ===== Music =====
-const invitationMusic = new Audio("music/La%20Valse%20de%20LAmour.mp3");
+const invitationMusic = new Audio("music/Todo%20por%20un%20sue%C3%B1o.mp3");
 invitationMusic.loop = true;
 invitationMusic.preload = "auto";
 let hasOpenedInvitation = false;
