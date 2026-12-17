@@ -100,7 +100,7 @@ const carouselDots = document.getElementById("carousel-dots");
 
 if (carousel && carouselDots) {
   const slides = Array.from(carousel.querySelectorAll(".carousel-slide"));
-  const INTERVAL_MS = 3000;
+  const INTERVAL_MS = 5000;
   let currentIndex = 0;
   let carouselTimer = null;
 
